@@ -10,6 +10,11 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Bridge Master – keep Tower Bridge's steam-hydraulic machinery running smoothly for two minutes.">
 <title>Bridge Master</title>
+<script>
+// One-time import of saved data from the old github.io address (see redirect/).
+try{var m=location.hash.match(/^#migrate=(.+)$/);if(m&&document.referrer.indexOf('https://giamat13.github.io/')===0){var o=JSON.parse(decodeURIComponent(m[1]));for(var k in o)if(k.indexOf('bridgeMaster.')===0&&localStorage.getItem(k)===null)localStorage.setItem(k,String(o[k]));}
+if(m)history.replaceState(null,'',location.pathname+location.search);}catch(e){}
+</script>
 <style>
 :root {
   --ink: #2b2825;

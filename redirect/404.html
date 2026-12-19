@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>Bridge Master</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://towerbridge.giamat13.com/"></noscript>
+<script>
+// Moves the old github.io address to the new domain, keeping path, query and saved data.
+var d={};try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('bridgeMaster.')===0)d[k]=localStorage.getItem(k);}}catch(e){}
+var p=location.pathname.replace(/^\/towerbridge-sim\/?/,'');
+var h=Object.keys(d).length?'#migrate='+encodeURIComponent(JSON.stringify(d)):'';
+location.replace('https://towerbridge.giamat13.com/'+p+location.search+h);
+</script>

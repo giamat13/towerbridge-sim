@@ -1,0 +1,12 @@
+CLAUDE.md
+deploy-original.sh
+.github
+.agent-dashboard
+.wrangler
+wrangler.jsonc
+.assetsignore
+redirect
+.gitignore
+.gitattributes
+node_modules
+.git
