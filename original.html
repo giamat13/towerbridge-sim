@@ -10,6 +10,18 @@
 <meta name="format-detection" content="telephone=no">
 <meta name="description" content="Bridge Master – keep Tower Bridge's steam-hydraulic machinery running smoothly for two minutes.">
 <title>Bridge Master</title>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4B6DQ67"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+// Report what players click: the nearest button/link/control, by id, label or text.
+document.addEventListener('click', function (e) {
+  var t = e.target.closest && e.target.closest('button, a, [role=button], [id], canvas');
+  if (!t) return;
+  gtag('event', 'ui_click', { target: (t.id || t.getAttribute('aria-label') || t.textContent || t.tagName).trim().slice(0, 60), era: location.search.indexOf('era=modern') >= 0 ? 'modern' : 'victorian' });
+}, true);
+</script>
 <style>
 :root {
   --ink: #2b2825;
